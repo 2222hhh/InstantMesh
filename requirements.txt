@@ -1,4 +1,4 @@
-pytorch-lightning==2.1.2
+pytorch-lightning==2.6.1
 gradio==3.41.2
 huggingface-hub
 einops
